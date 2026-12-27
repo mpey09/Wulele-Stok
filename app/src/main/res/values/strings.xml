@@ -1,0 +1,19 @@
+<resources>
+    <string name="app_name">WulelePhone Stocklist</string>
+    <string name="nav_dashboard">Dasbor</string>
+    <string name="nav_inventory">Inventaris</string>
+    <string name="nav_restock">Isi Ulang</string>
+    <string name="nav_history">Riwayat</string>
+    <string name="cd_hero_banner">Latar inventaris WulelePhone Stocklist</string>
+    <string name="cd_empty_illustration">Ilustrasi daftar kosong</string>
+    <string name="cd_add_product">Tambah produk baru</string>
+    <string name="cd_quick_stock">Atur stok masuk atau keluar cepat</string>
+    <string name="cd_export_csv">Ekspor laporan ke CSV</string>
+    <string name="cd_search">Cari suku cadang</string>
+    <string name="cd_clear_search">Hapus pencarian</string>
+    <string name="cd_edit_product">Edit produk</string>
+    <string name="cd_delete_product">Hapus produk</string>
+    <string name="cd_toggle_view">Ganti tampilan kartu atau tabel</string>
+    <string name="cd_close">Tutup</string>
+    <string name="cd_theme_toggle">Ganti tema terang atau gelap</string>
+</resources>

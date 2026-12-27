@@ -1,0 +1,6 @@
+{
+  "name": "WulelePhone Stocklist",
+  "description": "Aplikasi inventaris suku cadang ponsel dengan dukungan multi-unit Pcs & Karton, peringatan stok rendah, log pergerakan, dan ekspor CSV.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
