@@ -1,13 +1,15 @@
-name: Build WuleleStock App
+name: Build WuleleStock (Flutter)
+
 on:
   push:
     branches: [ main ]
+  workflow_dispatch: {}
 
 jobs:
   build-android:
     runs-on: ubuntu-latest
     steps:
-      - name: Checkout repo
+      - name: Checkout WuleleStock
         uses: actions/checkout@v4
 
       - name: Setup Java
@@ -16,20 +18,22 @@ jobs:
           distribution: 'temurin'
           java-version: '17'
 
-      - name: Setup WuleleStock
+      - name: Setup Flutter
         uses: subosito/flutter-action@v2
         with:
           channel: 'stable'
+          cache: true
 
       - name: Get packages
-        run: WuleleStock pub get
+        run: flutter pub get
 
-      - name: Build APK
+      - name: Build APK release
         run: flutter build apk --release
 
       - name: Upload APK artifact
         uses: actions/upload-artifact@v4
         with:
-          name: WuleleStock-apk
+          name: wulestock-apk
           path: build/app/outputs/flutter-apk/app-release.apk
+          
           
